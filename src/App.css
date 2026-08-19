@@ -110,3 +110,44 @@
 .cartao-botao:hover {
   background-color: #3048c0;
 }
+
+/* Gênero do filme */
+.cartao-genero {
+  color: #888;
+  margin: 0 0 8px 0;
+  font-size: 13px;
+}
+
+/* Botão de curtir */
+.cartao-curtir {
+  margin-top: 8px;
+  padding: 6px 12px;
+  border: 1px solid #e74c3c;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #e74c3c;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.cartao-curtir:hover {
+  background-color: #e74c3c;
+  color: #fff;
+}
+
+/* Rodapé */
+.rodape {
+  text-align: center;
+  margin-top: 40px;
+  padding: 16px;
+  color: #999;
+  border-top: 1px solid #e0e0e0;
+}
+
+/* Página de contato */
+.contato {
+  max-width: 500px;
+  margin: 0 auto;
+  text-align: center;
+  color: #333;
+}
